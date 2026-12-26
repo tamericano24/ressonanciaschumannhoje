@@ -1,0 +1,37 @@
+{
+  "atualizado": "2026-12-26T10:41:43+00:00",
+  "fonte": "https://sos70.ru/provider.php?file=shm.jpg",
+  "escala": "intensidade 0-100 na escala de cor do espectrograma, nao calibrada em picotesla",
+  "janela_horas": 72,
+  "horas_registadas": 68.5,
+  "estado": "ok",
+  "hora_local_tomsk": 20.5,
+  "atraso_horas": 0.0,
+  "motivo_do_atraso": null,
+  "fundamental": {
+    "modo": "fundamental",
+    "nominal_hz": 7.83,
+    "estado": "ok",
+    "pico_hz": 7.6,
+    "intensidade": 59.4,
+    "fundo": 44.8
+  },
+  "harmonicas": [
+    {
+      "modo": "2a harmonica",
+      "nominal_hz": 14.3,
+      "estado": "ok",
+      "pico_hz": 14.1,
+      "intensidade": 43.1,
+      "fundo": 38.5
+    },
+    {
+      "modo": "3a harmonica",
+      "nominal_hz": 20.8,
+      "estado": "ok",
+      "pico_hz": 19.9,
+      "intensidade": 27.8,
+      "fundo": 21.2
+    }
+  ]
+}

@@ -1,1 +1,1 @@
-{"campos":["t","hz","intensidade","estado"],"dias":30,"escala":"intensidade 0-100 na escala de cor do espectrograma, nao calibrada","correcoes":[],"dados":[["2026-12-27T13:44:05+00:00",7.5,47.9,"ok"]]}
+{"campos":["t","hz","intensidade","estado"],"dias":30,"escala":"intensidade 0-100 na escala de cor do espectrograma, nao calibrada","correcoes":[],"dados":[["2026-12-27T13:44:05+00:00",7.5,47.9,"ok"],["2026-12-27T18:37:43+00:00",7.4,76.4,"ok"]]}

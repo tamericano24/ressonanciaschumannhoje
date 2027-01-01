@@ -1,37 +1,37 @@
 {
-  "atualizado": "2027-01-01T10:34:12+00:00",
+  "atualizado": "2027-01-01T18:38:34+00:00",
   "fonte": "https://sos70.ru/provider.php?file=shm.jpg",
   "escala": "intensidade 0-100 na escala de cor do espectrograma, nao calibrada em picotesla",
   "janela_horas": 72,
-  "horas_registadas": 65.5,
+  "horas_registadas": 49.5,
   "estado": "ok",
-  "hora_local_tomsk": 17.5,
+  "hora_local_tomsk": 1.5,
   "atraso_horas": 0.0,
   "motivo_do_atraso": null,
   "fundamental": {
     "modo": "fundamental",
     "nominal_hz": 7.83,
     "estado": "ok",
-    "pico_hz": 8.1,
-    "intensidade": 37.5,
-    "fundo": 28.8
+    "pico_hz": 6.9,
+    "intensidade": 51.2,
+    "fundo": 44.8
   },
   "harmonicas": [
     {
       "modo": "2a harmonica",
       "nominal_hz": 14.3,
       "estado": "ok",
-      "pico_hz": 14.3,
-      "intensidade": 38.7,
-      "fundo": 30.6
+      "pico_hz": 13.8,
+      "intensidade": 34.9,
+      "fundo": 24.7
     },
     {
       "modo": "3a harmonica",
       "nominal_hz": 20.8,
       "estado": "ok",
       "pico_hz": 19.9,
-      "intensidade": 38.5,
-      "fundo": 23.6
+      "intensidade": 28.5,
+      "fundo": 18.8
     }
   ]
 }
